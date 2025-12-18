@@ -1,0 +1,10 @@
+name: JavaKB
+main: JavaKB\Main
+version: 1.0.0
+api: 5.0.0
+author: Funaoo
+description: Knockback estilo Java Edition
+
+permissions:
+  javakb.command:
+    default: op

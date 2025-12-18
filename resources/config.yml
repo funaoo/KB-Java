@@ -1,0 +1,12 @@
+knockback:
+  horizontal: 0.3
+  vertical: 0.4
+  enabled: true
+
+messages:
+  prefix: "&r&l§6JavaKB§r "
+  kb-set: "§aKnockback configurado: §eH:{horizontal} V:{vertical}"
+  kb-reset: "§aKnockback reseteado a valores Java"
+  kb-enabled: "§aKnockback Java activado"
+  kb-disabled: "§cKnockback Java desactivado"
+  no-permission: "§cNo tienes permisos para usar este comando"
